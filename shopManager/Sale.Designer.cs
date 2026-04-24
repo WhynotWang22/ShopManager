@@ -215,6 +215,7 @@
             this.add_btn_SL.TabIndex = 30;
             this.add_btn_SL.Text = "Insert";
             this.add_btn_SL.UseVisualStyleBackColor = false;
+            this.add_btn_SL.Click += new System.EventHandler(this.add_btn_SL_Click);
             // 
             // ProID_CB
             // 
@@ -400,6 +401,7 @@
             this.QUAN_SL.Name = "QUAN_SL";
             this.QUAN_SL.Size = new System.Drawing.Size(153, 28);
             this.QUAN_SL.TabIndex = 41;
+            this.QUAN_SL.TextChanged += new System.EventHandler(this.QUAN_SL_TextChanged);
             // 
             // label8
             // 
